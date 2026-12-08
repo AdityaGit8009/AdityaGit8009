@@ -27,3 +27,7 @@ jobs:
           python-version: '3.12'
       - name: Check generator, links and SVGs
         run: python -m unittest discover -s tests -v
+      - name: Build hosted profile
+        run: |
+          npm ci --ignore-scripts --no-audit --no-fund
+          npm run build
