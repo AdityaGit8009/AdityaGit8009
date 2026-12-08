@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 222" role="img" aria-labelledby="title desc">
+<title id="title">Inside two projects</title><desc id="desc">Two paths from interface to server to data, with a row for EnterpriseOS and one for Student Management.</desc>
+<style>.bg{fill:#f8f5ed}.ink{fill:#192e2a}.detail{fill:#31584f}.line{stroke:#92aba1}.accent{fill:#a2492b}text{font-family:system-ui,sans-serif}.label{font-size:16px;letter-spacing:2px}.name{font-size:26px;font-weight:650}.step{font-size:21px}@media(prefers-color-scheme:dark){.bg{fill:#172721}.ink{fill:#f7f3e6}.detail{fill:#d1e0d4}.line{stroke:#729585}.accent{fill:#f6ad8d}}</style>
+<rect class="bg" width="1040" height="222" rx="16"/><g class="detail label"><text x="32" y="38">PROJECT</text><text x="340" y="38">INTERFACE</text><text x="593" y="38">SERVER</text><text x="810" y="38">DATA</text></g>
+<path class="line" fill="none" d="M32 56h976M32 135h976"/>
+<g class="ink name"><text x="32" y="105">EnterpriseOS</text><text x="32" y="186">Student Management</text></g>
+<g class="detail step"><text x="340" y="104">React + TypeScript</text><text x="593" y="104">Spring Boot</text><text x="810" y="104">MySQL</text><text x="340" y="185">Blade views</text><text x="593" y="185">Laravel</text><text x="810" y="185">Academic records</text></g>
+<g class="line" stroke-width="2" fill="none"><path d="M540 97h28m-5-5 5 5-5 5m184-5h33m-5-5 5 5-5 5M540 178h28m-5-5 5 5-5 5m184-5h33m-5-5 5 5-5 5"/></g><g class="accent"><circle cx="310" cy="98" r="4"/><circle cx="310" cy="179" r="4"/></g>
+</svg>
