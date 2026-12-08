@@ -2,7 +2,7 @@
 
 I build the parts of a web app where a click becomes a lasting record. In my projects, that might be a student applying for an internship, a librarian checking in a book, or an administrator restoring a backup. I'm a Computer Science & Engineering student in Lucknow, India.
 
-[Portfolio](https://adityagit8009.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/vish-aditya/) · [Email](mailto:adityapratap05072005@gmail.com)
+[Portfolio](https://adityagit-portfolio.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/vish-aditya/) · [Email](mailto:adityapratap05072005@gmail.com)
 
 <img src="./assets/project-paths.svg" width="100%" alt="EnterpriseOS connects React and TypeScript to Spring Boot and MySQL. Student Management connects Blade views to Laravel and academic records.">
 
@@ -19,9 +19,9 @@ Look up a title by ISBN, check out a copy, then return it. The catalog and membe
 
 ## Smaller things you can try
 
-- **Use a calculator from the keyboard.** Type `2 + 3 * 4` and press Enter. [Open calculator](https://adityagit8009.github.io/Calculator/)
-- **Watch three temperature scales move together.** Enter `-40` in Celsius to see where Celsius and Fahrenheit meet. [Open converter](https://adityagit8009.github.io/Tempererature-Converter/TemperatureConverterPro/)
-- **Try a form, then inspect its state.** Submit the student form, edit a field, and use “Copy submitted details” to see which values were saved. [Open JavaScript exercises](https://adityagit8009.github.io/JS-Task/#exercises)
+- **Use a calculator from the keyboard.** Type `2 + 3 * 4` and press Enter. [Open calculator](https://adityagit-calculator.vercel.app/)
+- **Watch three temperature scales move together.** Enter `-40` in Celsius to see where Celsius and Fahrenheit meet. [Open converter](https://adityagit-temperature-converter.vercel.app/)
+- **Try a form, then inspect its state.** Submit the student form, edit a field, and use “Copy submitted details” to see which values were saved. [Open JavaScript exercises](https://adityagit-javascript-exercises.vercel.app/#exercises)
 
 ## Background
 
