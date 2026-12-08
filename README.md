@@ -9,13 +9,13 @@ I build the parts of a web app where a click becomes a lasting record. In my pro
 ## Three projects to open first
 
 **EnterpriseOS · Business operations**  
-Start with a question I care about: can a backup be restored? The verification script imports the dump into an isolated database, compares table counts and checks file hashes. The React client and Java API live in the same repository. [Restore verification](https://github.com/AdityaGit8009/EnterpriseOS/blob/main/Backup-EnterpriseOS.ps1) · [Java API](https://github.com/AdityaGit8009/EnterpriseOS/tree/main/services/api)
+Start with a question I care about: can a backup be restored? The verification script imports the dump into an isolated database, compares table counts and checks file hashes. The React client and Java API live in the same repository. [Explore the planning timeline](https://adityagit-enterpriseos-planning.vercel.app/) ? [Restore verification](https://github.com/AdityaGit8009/EnterpriseOS/blob/main/Backup-EnterpriseOS.ps1) · [Java API](https://github.com/AdityaGit8009/EnterpriseOS/tree/main/services/api)
 
 **Launchpad · College placements**  
-Follow a student's application from a search result to the recruiter's queue. The server checks eligibility and limits recruiters to their own postings. The integration tests exercise the real servlet container. [Project and setup](https://github.com/AdityaGit8009/college-placement-portal) · [Integration tests](https://github.com/AdityaGit8009/college-placement-portal/blob/main/src/test/java/edu/campus/PortalTest.java)
+Follow a student's application from a search result to the recruiter's queue. The server checks eligibility and limits recruiters to their own postings. The integration tests exercise the real servlet container. [Search sample openings](https://adityagit-launchpad-opportunities.vercel.app/) ? [Project and setup](https://github.com/AdityaGit8009/college-placement-portal) · [Integration tests](https://github.com/AdityaGit8009/college-placement-portal/blob/main/src/test/java/edu/campus/PortalTest.java)
 
 **LibraryHub · Browser-based circulation desk**  
-Look up a title by ISBN, check out a copy, then return it. The catalog and member record follow the same loan across navigation. This Next.js demo stores changes in the current browser tab. [Try LibraryHub](https://v0-library-admin-panel.vercel.app/) · [Source](https://github.com/AdityaGit8009/library-admin-panel)
+Look up a title by ISBN, check out a copy, then return it. The catalog and member record follow the same loan across navigation. This Next.js demo stores changes in the current browser tab. [Try LibraryHub](https://v0-library-admin-panel-hazel.vercel.app/) · [Source](https://github.com/AdityaGit8009/library-admin-panel)
 
 ## Smaller things you can try
 
