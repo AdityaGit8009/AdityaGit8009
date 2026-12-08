@@ -124,6 +124,18 @@ class GeneratorTests(unittest.TestCase):
         self.assertNotIn("preview", markup)
         self.assertNotIn("stable releases", profile.work_markup([]))
 
+    def test_feed_uses_only_the_matching_merged_pull_request_title(self):
+        oid = "a" * 40
+        matched = {"title": "Fix form | submit", "mergeCommit": {"oid": oid},
+                   "repository": {"nameWithOwner": profile.USER + "/sample"}}
+        commit = {"oid": oid, "committedDate": "2026-12-08T10:00:00Z", "messageHeadline": "Merge pull request #1",
+                  "associatedPullRequests": {"nodes": [
+                      matched | {"title": "Other repository", "repository": {"nameWithOwner": "other/sample"}},
+                      matched | {"title": "Still open", "mergeCommit": None}, matched]}}
+        markup = profile.work_markup([project("sample", defaultBranchRef={"target": commit})])
+        self.assertIn("Fix form &#124; submit", markup)
+        self.assertNotIn("Merge pull request", markup)
+
     def test_render_is_idempotent_and_preserves_authored_sections(self):
         template = ("Intro\n<!-- RECENT_WORK_START --><!-- RECENT_WORK_END -->\n"
                     "My bio\n<!-- PUBLIC_REPOS_START --><!-- PUBLIC_REPOS_END -->\nFooter")

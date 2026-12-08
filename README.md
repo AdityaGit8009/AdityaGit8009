@@ -34,11 +34,11 @@ The latest change on each of five recently updated public projects. Open a title
 <!-- RECENT_WORK_START -->
 | Date (UTC) | Project | Latest default-branch commit |
 | --- | --- | --- |
-| 2026-12-08 | [Spotify-clone](https://github.com/AdityaGit8009/Spotify-clone) | [Merge pull request #1 from AdityaGit8009/codex/focused-maintenance](https://github.com/AdityaGit8009/Spotify-clone/commit/155bffc4142d098bfc5078b3b75d3fad3cb684e1) |
-| 2026-12-08 | [TajHotel](https://github.com/AdityaGit8009/TajHotel) | [Merge pull request #1 from AdityaGit8009/codex/focused-maintenance](https://github.com/AdityaGit8009/TajHotel/commit/4b9a882e2376429c7a3883df728019e15c187d8f) |
-| 2026-12-08 | [SecondGitRepo](https://github.com/AdityaGit8009/SecondGitRepo) | [Merge pull request #2 from AdityaGit8009/fix/visible-page-heading](https://github.com/AdityaGit8009/SecondGitRepo/commit/1878340991753cdb11c543ff0c493a5e5b3ba429) |
-| 2026-12-08 | [IIMM-Ayodhya](https://github.com/AdityaGit8009/IIMM-Ayodhya) | [Merge pull request #1 from AdityaGit8009/codex/focused-maintenance](https://github.com/AdityaGit8009/IIMM-Ayodhya/commit/7af418cebbf5e2ac0b92f6c7ae550a7dbdfbe2c3) |
-| 2026-12-08 | [Web-BNMC](https://github.com/AdityaGit8009/Web-BNMC) | [Merge pull request #1 from AdityaGit8009/codex/focused-maintenance](https://github.com/AdityaGit8009/Web-BNMC/commit/2625a6ce8e6395da4b5f415237ed96a8e0ec007a) |
+| 2026-12-08 | [Web-BNMC](https://github.com/AdityaGit8009/Web-BNMC) | [Fit college page images to narrow viewports](https://github.com/AdityaGit8009/Web-BNMC/commit/b8472759de52d3fac7d571add0cd10d80ebb9aff) |
+| 2026-12-08 | [Youtube-Frontend](https://github.com/AdityaGit8009/Youtube-Frontend) | [Restore a visible focus indicator for search](https://github.com/AdityaGit8009/Youtube-Frontend/commit/2b2f5501e038670b0eec1b379b01c46b82a550eb) |
+| 2026-12-08 | [Spotify-clone](https://github.com/AdityaGit8009/Spotify-clone) | [Remember the keyboard shortcuts setting](https://github.com/AdityaGit8009/Spotify-clone/commit/fcab0fefc6d7def09571e235bd77c736aba283a1) |
+| 2026-12-08 | [Tic-Tac-Toe](https://github.com/AdityaGit8009/Tic-Tac-Toe) | [Link to the playable board from the repository root](https://github.com/AdityaGit8009/Tic-Tac-Toe/commit/ed3f6e24020650c6216c0aa9fb85ea80b957a391) |
+| 2026-12-08 | [Tempererature-Converter](https://github.com/AdityaGit8009/Tempererature-Converter) | [Allow decimal values in all temperature fields](https://github.com/AdityaGit8009/Tempererature-Converter/commit/cda0ba3eb2aa8807f03f37cb83c3afd7e84a7977) |
 <!-- RECENT_WORK_END -->
 
 <details>
@@ -47,16 +47,16 @@ The latest change on each of five recently updated public projects. Open a title
 <!-- PUBLIC_REPOS_START -->
 | Repository | Primary language | Last push (UTC) |
 | --- | --- | --- |
-| [Spotify-clone](https://github.com/AdityaGit8009/Spotify-clone) | JavaScript | 2026-12-08 |
-| [TajHotel](https://github.com/AdityaGit8009/TajHotel) | HTML | 2026-12-08 |
-| [GitSecondRepo](https://github.com/AdityaGit8009/GitSecondRepo) | — | 2026-12-08 |
-| [ApnaCollege-Project](https://github.com/AdityaGit8009/ApnaCollege-Project) | Python | 2026-12-08 |
-| [IIMM-Ayodhya](https://github.com/AdityaGit8009/IIMM-Ayodhya) | — | 2026-12-08 |
-| [SecondGitRepo](https://github.com/AdityaGit8009/SecondGitRepo) | HTML | 2026-12-08 |
+| [Portfolio](https://github.com/AdityaGit8009/Portfolio) | HTML | 2026-12-08 |
 | [Web-BNMC](https://github.com/AdityaGit8009/Web-BNMC) | HTML | 2026-12-08 |
+| [JQuery-Task](https://github.com/AdityaGit8009/JQuery-Task) | HTML | 2026-12-08 |
+| [JS-Task](https://github.com/AdityaGit8009/JS-Task) | HTML | 2026-12-08 |
+| [SecondGitRepo](https://github.com/AdityaGit8009/SecondGitRepo) | HTML | 2026-12-08 |
+| [Youtube-Frontend](https://github.com/AdityaGit8009/Youtube-Frontend) | HTML | 2026-12-08 |
+| [Spotify-clone](https://github.com/AdityaGit8009/Spotify-clone) | JavaScript | 2026-12-08 |
 | [Tic-Tac-Toe](https://github.com/AdityaGit8009/Tic-Tac-Toe) | JavaScript | 2026-12-08 |
+| [Tempererature-Converter](https://github.com/AdityaGit8009/Tempererature-Converter) | JavaScript | 2026-12-08 |
 | [Keyboard-frontend](https://github.com/AdityaGit8009/Keyboard-frontend) | HTML | 2026-12-08 |
-| [library-admin-panel](https://github.com/AdityaGit8009/library-admin-panel) | TypeScript | 2026-12-08 |
 <!-- PUBLIC_REPOS_END -->
 
 [All public repositories](https://github.com/AdityaGit8009?tab=repositories)

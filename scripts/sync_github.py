@@ -62,7 +62,10 @@ PROJECTS_QUERY = """query ($login: String!, $cursor: String) {
         name owner { login } visibility isFork isArchived pushedAt
         primaryLanguage { name }
         languages(first: 100) { edges { size node { name } } pageInfo { hasNextPage } }
-        defaultBranchRef { target { ... on Commit { oid committedDate messageHeadline } } }
+        defaultBranchRef { target { ... on Commit {
+          oid committedDate messageHeadline
+          associatedPullRequests(first: 5) { nodes { title mergeCommit { oid } repository { nameWithOwner } } }
+        } } }
         latestRelease { tagName publishedAt isDraft isPrerelease }
       }
     }
@@ -319,7 +322,13 @@ def work_markup(repos: list[dict]) -> str:
             raise ValueError("Invalid commit ID from GitHub")
         name = urllib.parse.quote(repo["name"], safe="")
         url = f"{PROFILE}/{name}/commit/{oid}"
-        title = cell(commit["messageHeadline"] or oid[:7])
+        headline = commit["messageHeadline"] or oid[:7]
+        for pull in (commit.get("associatedPullRequests") or {}).get("nodes", []):
+            if ((pull.get("mergeCommit") or {}).get("oid") == oid
+                    and pull["repository"]["nameWithOwner"].casefold() == f"{USER}/{repo['name']}".casefold()):
+                headline = pull["title"]
+                break
+        title = cell(headline)
         lines.append(f"| {commit['committedDate'][:10]} | {repo_link(repo)} | [{title}]({url}) |")
 
     if releases:
