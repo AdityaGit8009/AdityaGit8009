@@ -1,112 +1,74 @@
-<h1 align="center"><img src="./assets/banner.svg" width="100%" alt="Aditya Pratap Vishwakarma · Java and Spring Boot · PHP and Laravel"></h1>
+# Aditya Pratap Vishwakarma
 
-<p align="center">
-  <a href="https://adityagit8009.github.io/Portfolio/"><b>Portfolio</b></a> ·
-  <a href="https://github.com/AdityaGit8009/EnterpriseOS"><b>Explore EnterpriseOS</b></a> ·
-  <a href="https://adityagit8009.github.io/Calculator/">Try the calculator</a> ·
-  <a href="https://www.linkedin.com/in/vish-aditya/">LinkedIn</a> ·
-  <a href="mailto:adityapratap05072005@gmail.com">Email</a>
-</p>
+I build the parts of a web app where a click becomes a lasting record. In my projects, that might be a student applying for an internship, a librarian checking in a book, or an administrator restoring a backup. I'm a Computer Science & Engineering student in Lucknow, India.
 
-I'm **Aditya**, a Computer Science & Engineering student in Lucknow. I build web applications with **Java and Spring Boot** and **PHP and Laravel**. I enjoy following a feature from the screen through its API to the records it writes in MySQL.
+[Portfolio](https://adityagit8009.github.io/Portfolio/) · [LinkedIn](https://www.linkedin.com/in/vish-aditya/) · [Email](mailto:adityapratap05072005@gmail.com)
 
-[Selected projects](#selected-projects) · [Recent work](#recent-work) · [Stack and background](#stack-and-background) · [GitHub activity](#github-activity)
+<img src="./assets/project-paths.svg" width="100%" alt="EnterpriseOS connects React and TypeScript to Spring Boot and MySQL. Student Management connects Blade views to Laravel and academic records.">
 
-## Selected projects
+## Three projects to open first
 
-### EnterpriseOS
+**EnterpriseOS · Business operations**  
+Start with a question I care about: can a backup be restored? The verification script imports the dump into an isolated database, compares table counts and checks file hashes. The React client and Java API live in the same repository. [Restore verification](https://github.com/AdityaGit8009/EnterpriseOS/blob/main/Backup-EnterpriseOS.ps1) · [Java API](https://github.com/AdityaGit8009/EnterpriseOS/tree/main/services/api)
 
-A multi-tenant business operations platform for teams managing people, inventory and finance. The React and TypeScript client calls a Java 25 / Spring Boot API backed by MySQL. To see how the application fits together, start with the client and API side by side.
+**Launchpad · College placements**  
+Follow a student's application from a search result to the recruiter's queue. The server checks eligibility and limits recruiters to their own postings. The integration tests exercise the real servlet container. [Project and setup](https://github.com/AdityaGit8009/college-placement-portal) · [Integration tests](https://github.com/AdityaGit8009/college-placement-portal/blob/main/src/test/java/edu/campus/PortalTest.java)
 
-[Repository](https://github.com/AdityaGit8009/EnterpriseOS) · [React client](https://github.com/AdityaGit8009/EnterpriseOS/tree/main/apps/web) · [Java API](https://github.com/AdityaGit8009/EnterpriseOS/tree/main/services/api) · [![EnterpriseOS verification](https://github.com/AdityaGit8009/EnterpriseOS/actions/workflows/verify.yml/badge.svg?branch=main)](https://github.com/AdityaGit8009/EnterpriseOS/actions/workflows/verify.yml)
+**LibraryHub · Browser-based circulation desk**  
+Look up a title by ISBN, check out a copy, then return it. The catalog and member record follow the same loan across navigation. This Next.js demo stores changes in the current browser tab. [Try LibraryHub](https://v0-library-admin-panel.vercel.app/) · [Source](https://github.com/AdityaGit8009/library-admin-panel)
 
-### Education software
+## Smaller things you can try
 
-| Project | What to explore |
-| --- | --- |
-| [Learning Management](https://github.com/AdityaGit8009/lms-laravel) | Laravel routes and Blade views for attendance, assessments and learning content. [Related LMS repository](https://github.com/AdityaGit8009/lms) |
-| [Student Management](https://github.com/AdityaGit8009/SMS) | A PHP and Laravel application for student records, fees and examinations. |
+- **Use a calculator from the keyboard.** Type `2 + 3 * 4` and press Enter. [Open calculator](https://adityagit8009.github.io/Calculator/)
+- **Watch three temperature scales move together.** Enter `-40` in Celsius to see where Celsius and Fahrenheit meet. [Open converter](https://adityagit8009.github.io/Tempererature-Converter/TemperatureConverterPro/)
+- **Try a form, then inspect its state.** Submit the student form, edit a field, and use “Copy submitted details” to see which values were saved. [Open JavaScript exercises](https://adityagit8009.github.io/JS-Task/#exercises)
 
-### In the browser
+## Background
 
-| Project | Try it |
-| --- | --- |
-| [Calculator](https://github.com/AdityaGit8009/Calculator) | Type `2 + 3 * 4` to see the keypad's operator precedence in action. [Open calculator](https://adityagit8009.github.io/Calculator/) |
-| [Temperature converter](https://github.com/AdityaGit8009/Tempererature-Converter) | Enter a value in Celsius, Fahrenheit or Kelvin to update the other two fields. [Open converter](https://adityagit8009.github.io/Tempererature-Converter/TemperatureConverterPro/) |
-| [Tic-tac-toe](https://github.com/AdityaGit8009/Tic-Tac-Toe) | Two players share a board. The [round logic](https://github.com/AdityaGit8009/Tic-Tac-Toe/blob/main/Tic%20Tac%20Toe/script.js) handles wins, draws and resetting the game. |
+At Softpro India Pvt. Ltd., I spent a year working with a development team on frontend and backend features. I'm studying for a B.Tech in Computer Science & Engineering at B. N. College of Engineering and Technology, Lucknow (AKTU), after a diploma at CSJM Government Polytechnic, Ambedkarnagar. My current interests are API design, relational data modeling and the foundations of machine learning.
 
-## Recent work
+## From the repositories
 
-The latest commit on each of my five most recently updated default branches. Each entry links to its diff.
+The latest change on each of five recently updated public projects. Open a title to read the diff.
 
 <!-- RECENT_WORK_START -->
 | Date (UTC) | Project | Latest default-branch commit |
 | --- | --- | --- |
-| 2026-12-08 | [Spotify-clone](https://github.com/AdityaGit8009/Spotify-clone) | [Merge pull request #1 from AdityaGit8009/codex/focused-maintenance](https://github.com/AdityaGit8009/Spotify-clone/commit/155bffc4142d098bfc5078b3b75d3fad3cb684e1) |
-| 2026-12-08 | [TajHotel](https://github.com/AdityaGit8009/TajHotel) | [Merge pull request #1 from AdityaGit8009/codex/focused-maintenance](https://github.com/AdityaGit8009/TajHotel/commit/4b9a882e2376429c7a3883df728019e15c187d8f) |
-| 2026-12-08 | [SecondGitRepo](https://github.com/AdityaGit8009/SecondGitRepo) | [Merge pull request #2 from AdityaGit8009/fix/visible-page-heading](https://github.com/AdityaGit8009/SecondGitRepo/commit/1878340991753cdb11c543ff0c493a5e5b3ba429) |
-| 2026-12-08 | [IIMM-Ayodhya](https://github.com/AdityaGit8009/IIMM-Ayodhya) | [Merge pull request #1 from AdityaGit8009/codex/focused-maintenance](https://github.com/AdityaGit8009/IIMM-Ayodhya/commit/7af418cebbf5e2ac0b92f6c7ae550a7dbdfbe2c3) |
-| 2026-12-08 | [Web-BNMC](https://github.com/AdityaGit8009/Web-BNMC) | [Merge pull request #1 from AdityaGit8009/codex/focused-maintenance](https://github.com/AdityaGit8009/Web-BNMC/commit/2625a6ce8e6395da4b5f415237ed96a8e0ec007a) |
+| 2026-12-08 | [Web-BNMC](https://github.com/AdityaGit8009/Web-BNMC) | [Fit college page images to narrow viewports](https://github.com/AdityaGit8009/Web-BNMC/commit/b8472759de52d3fac7d571add0cd10d80ebb9aff) |
+| 2026-12-08 | [Youtube-Frontend](https://github.com/AdityaGit8009/Youtube-Frontend) | [Restore a visible focus indicator for search](https://github.com/AdityaGit8009/Youtube-Frontend/commit/2b2f5501e038670b0eec1b379b01c46b82a550eb) |
+| 2026-12-08 | [Spotify-clone](https://github.com/AdityaGit8009/Spotify-clone) | [Remember the keyboard shortcuts setting](https://github.com/AdityaGit8009/Spotify-clone/commit/fcab0fefc6d7def09571e235bd77c736aba283a1) |
+| 2026-12-08 | [Tic-Tac-Toe](https://github.com/AdityaGit8009/Tic-Tac-Toe) | [Link to the playable board from the repository root](https://github.com/AdityaGit8009/Tic-Tac-Toe/commit/ed3f6e24020650c6216c0aa9fb85ea80b957a391) |
+| 2026-12-08 | [Tempererature-Converter](https://github.com/AdityaGit8009/Tempererature-Converter) | [Allow decimal values in all temperature fields](https://github.com/AdityaGit8009/Tempererature-Converter/commit/cda0ba3eb2aa8807f03f37cb83c3afd7e84a7977) |
 <!-- RECENT_WORK_END -->
 
 <details>
-<summary><b>Public project index</b></summary>
-
-The ten most recently pushed repositories I own, excluding forks, archives and this profile.
+<summary>Browse the public project index</summary>
 
 <!-- PUBLIC_REPOS_START -->
 | Repository | Primary language | Last push (UTC) |
 | --- | --- | --- |
-| [Spotify-clone](https://github.com/AdityaGit8009/Spotify-clone) | JavaScript | 2026-12-08 |
-| [TajHotel](https://github.com/AdityaGit8009/TajHotel) | HTML | 2026-12-08 |
-| [GitSecondRepo](https://github.com/AdityaGit8009/GitSecondRepo) | — | 2026-12-08 |
-| [ApnaCollege-Project](https://github.com/AdityaGit8009/ApnaCollege-Project) | Python | 2026-12-08 |
-| [IIMM-Ayodhya](https://github.com/AdityaGit8009/IIMM-Ayodhya) | — | 2026-12-08 |
-| [SecondGitRepo](https://github.com/AdityaGit8009/SecondGitRepo) | HTML | 2026-12-08 |
+| [Portfolio](https://github.com/AdityaGit8009/Portfolio) | HTML | 2026-12-08 |
 | [Web-BNMC](https://github.com/AdityaGit8009/Web-BNMC) | HTML | 2026-12-08 |
+| [JQuery-Task](https://github.com/AdityaGit8009/JQuery-Task) | HTML | 2026-12-08 |
+| [JS-Task](https://github.com/AdityaGit8009/JS-Task) | HTML | 2026-12-08 |
+| [SecondGitRepo](https://github.com/AdityaGit8009/SecondGitRepo) | HTML | 2026-12-08 |
+| [Youtube-Frontend](https://github.com/AdityaGit8009/Youtube-Frontend) | HTML | 2026-12-08 |
+| [Spotify-clone](https://github.com/AdityaGit8009/Spotify-clone) | JavaScript | 2026-12-08 |
 | [Tic-Tac-Toe](https://github.com/AdityaGit8009/Tic-Tac-Toe) | JavaScript | 2026-12-08 |
+| [Tempererature-Converter](https://github.com/AdityaGit8009/Tempererature-Converter) | JavaScript | 2026-12-08 |
 | [Keyboard-frontend](https://github.com/AdityaGit8009/Keyboard-frontend) | HTML | 2026-12-08 |
-| [library-admin-panel](https://github.com/AdityaGit8009/library-admin-panel) | TypeScript | 2026-12-08 |
 <!-- PUBLIC_REPOS_END -->
 
-[Browse all public repositories](https://github.com/AdityaGit8009?tab=repositories)
+[All public repositories](https://github.com/AdityaGit8009?tab=repositories)
 
 </details>
-
-## Stack and background
-
-<img src="./assets/stack.svg" width="100%" alt="Frontend tools include HTML, CSS, JavaScript and Bootstrap. Backend tools include Java, Spring Boot, PHP, Laravel and REST APIs. Data and development tools include MySQL, Git, GitHub, WordPress and VS Code.">
-
-I also work with C. Right now I'm focusing on API design, relational data modeling and the fundamentals of AI and machine learning.
 
 <details>
-<summary><b>Experience and education</b></summary>
+<summary>Contribution calendar and language breakdown</summary>
 
-- **Softpro India Pvt. Ltd.** One year working with a development team on practical frontend and backend skills, technical communication and problem-solving.
-- **B.Tech in Computer Science & Engineering** at B. N. College of Engineering and Technology, Lucknow (AKTU), through lateral entry.
-- **Diploma in Computer Science & Engineering** from CSJM Government Polytechnic, Ambedkarnagar (UPBTE).
+<img src="./assets/contributions.svg" width="100%" alt="Contribution calendar based on my public GitHub profile.">
+<img src="./assets/languages.svg" width="100%" alt="Language shares by code size across up to fifty recently pushed public projects.">
 
-My other work includes PHP and MySQL e-commerce development, HR management with Java and Spring Boot, and PHP and WordPress work on college websites and EDORO.ai.
-
-[Personal portfolio](https://adityagit8009.github.io/Portfolio/) · [Portfolio source](https://github.com/AdityaGit8009/Portfolio)
+The profile refreshes daily from public GitHub data. [Refresh workflow](./.github/workflows/update-profile.yml) · [Profile checks](./.github/workflows/validate-profile.yml)
 
 </details>
-
-## GitHub activity
-
-<img src="./assets/contributions.svg" width="100%" alt="GitHub contribution calendar showing the daily counts, days with contributions and highest daily count.">
-
-<img src="./assets/languages.svg" width="100%" alt="Language shares by code bytes in up to 50 of my most recently pushed public projects.">
-
-<details>
-<summary><b>How this profile updates</b></summary>
-
-The [refresh workflow](./.github/workflows/update-profile.yml) is scheduled daily at **03:17 UTC**. It reads public project metadata and default-branch commits. The calendar uses the day counts visible on my [signed-out GitHub profile](https://github.com/users/AdityaGit8009/contributions). When projects publish stable releases, up to three appear below the commit table. The language chart adds up the code bytes GitHub reports across up to 50 of my most recently pushed public, non-fork, unarchived projects.
-
-The [profile checks](./.github/workflows/validate-profile.yml) exercise the generator with fixtures and check the README's local links, section anchors and SVGs on pull requests. Dependabot checks the pinned GitHub Actions monthly.
-
-[![Profile checks](https://github.com/AdityaGit8009/AdityaGit8009/actions/workflows/validate-profile.yml/badge.svg?branch=main)](https://github.com/AdityaGit8009/AdityaGit8009/actions/workflows/validate-profile.yml) [![Profile refresh](https://github.com/AdityaGit8009/AdityaGit8009/actions/workflows/update-profile.yml/badge.svg?branch=main)](https://github.com/AdityaGit8009/AdityaGit8009/actions/workflows/update-profile.yml)
-
-</details>
-
-<img src="./assets/footer.svg" width="100%" alt="Learn. Build. Refine. Repeat.">
