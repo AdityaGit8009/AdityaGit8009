@@ -11,6 +11,7 @@ import os
 from pathlib import Path
 import re
 import sys
+import time
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -92,6 +93,10 @@ def fetch_repositories() -> list[dict]:
     return sorted(ordered, key=lambda repo: repo["pushedAt"] or "", reverse=True)
 
 
+class CalendarTotalMismatch(ValueError):
+    """The visible daily counts and yearly headline disagree."""
+
+
 class PublicCalendar(HTMLParser):
     """Read the day cells and accessible count labels in GitHub's signed-out calendar."""
 
@@ -141,7 +146,7 @@ class PublicCalendar(HTMLParser):
                               "contributionLevel": level})
             previous = day
         if sum(self.counts.values()) != self.total:
-            raise ValueError("Visible day counts do not match GitHub's public calendar total")
+            raise CalendarTotalMismatch("Visible day counts do not match GitHub's public calendar total")
         return weeks, self.total
 
 
@@ -150,11 +155,17 @@ def fetch_contributions() -> tuple[list[list[dict]], int]:
         f"https://github.com/users/{USER}/contributions",
         headers={"User-Agent": "AdityaGit8009-README-updater", "Accept-Language": "en-US"},
     )
-    parser = PublicCalendar()
-    with urllib.request.urlopen(request, timeout=30) as response:
-        parser.feed(response.read().decode("utf-8"))
-    parser.close()
-    return parser.weeks_and_total()
+    for attempt in range(3):
+        parser = PublicCalendar()
+        with urllib.request.urlopen(request, timeout=30) as response:
+            parser.feed(response.read().decode("utf-8"))
+        parser.close()
+        try:
+            return parser.weeks_and_total()
+        except CalendarTotalMismatch:
+            if attempt == 2:
+                raise
+            time.sleep(2 ** attempt)
 
 
 def svg_text(x, y, value, size=15, color=TEXT, weight=400, anchor="start"):

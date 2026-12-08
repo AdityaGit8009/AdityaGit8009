@@ -1,3 +1,4 @@
+import io
 import re
 import unittest
 from unittest.mock import patch
@@ -66,6 +67,27 @@ class GeneratorTests(unittest.TestCase):
             parser.feed(fragment.replace(missing, ""))
             with self.assertRaises(ValueError):
                 parser.weeks_and_total()
+
+    def test_calendar_refresh_retries_a_mismatched_total(self):
+        day = '<td id="day" data-date="2026-01-11" data-level="1"></td>'
+        tooltip = '<tool-tip for="day">1 contribution on January 11th.</tool-tip>'
+
+        def response(total):
+            return io.BytesIO(f'<h2>{total} contributions in the last year</h2>{day}{tooltip}'.encode())
+
+        with (patch.object(profile.urllib.request, "urlopen", side_effect=[response(2), response(1)]) as fetch,
+              patch.object(profile.time, "sleep") as sleep):
+            weeks, total = profile.fetch_contributions()
+        self.assertEqual(total, 1)
+        self.assertEqual(weeks[0][0]["contributionCount"], 1)
+        self.assertEqual(fetch.call_count, 2)
+        sleep.assert_called_once_with(1)
+
+        with (patch.object(profile.urllib.request, "urlopen", side_effect=[response(2) for _ in range(3)]) as fetch,
+              patch.object(profile.time, "sleep")):
+            with self.assertRaises(profile.CalendarTotalMismatch):
+                profile.fetch_contributions()
+        self.assertEqual(fetch.call_count, 3)
 
     def test_language_totals_use_complete_data_and_limit(self):
         langs = {"edges": [{"size": 40, "node": {"name": "Java"}}],
