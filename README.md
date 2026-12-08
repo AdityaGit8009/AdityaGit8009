@@ -42,11 +42,11 @@ The latest commit on each of my five most recently updated default branches. Eac
 <!-- RECENT_WORK_START -->
 | Date (UTC) | Project | Latest default-branch commit |
 | --- | --- | --- |
-| 2026-11-23 | [college-placement-portal](https://github.com/AdityaGit8009/college-placement-portal) | [Format placement portal sources, views and XML configuration](https://github.com/AdityaGit8009/college-placement-portal/commit/6b99bb13a44273d7329ef3c175c966ba4ed0838a) |
-| 2026-11-23 | [campus-connect](https://github.com/AdityaGit8009/campus-connect) | [Format Campus Connect application code and workflow tests](https://github.com/AdityaGit8009/campus-connect/commit/61a0f81beeea834090282b025218086de30314a5) |
-| 2026-11-23 | [hrms](https://github.com/AdityaGit8009/hrms) | [Introduce the PeopleOps project in the repository README](https://github.com/AdityaGit8009/hrms/commit/10c9b5c60df652a79ebbe98ceac4a70deaec3b63) |
-| 2026-11-21 | [Spotify-clone](https://github.com/AdityaGit8009/Spotify-clone) | [Document local launch, the original recordings, and player controls](https://github.com/AdityaGit8009/Spotify-clone/commit/82cd6609d7bd9274b6ff2f159cfb189cff3502f2) |
-| 2026-11-21 | [SecondGitRepo](https://github.com/AdityaGit8009/SecondGitRepo) | [Document both local preview options](https://github.com/AdityaGit8009/SecondGitRepo/commit/c122b790a1eb71a9ab62d2d61dab99d6ae1673fc) |
+| 2026-12-08 | [Spotify-clone](https://github.com/AdityaGit8009/Spotify-clone) | [Merge pull request #1 from AdityaGit8009/codex/focused-maintenance](https://github.com/AdityaGit8009/Spotify-clone/commit/155bffc4142d098bfc5078b3b75d3fad3cb684e1) |
+| 2026-12-08 | [TajHotel](https://github.com/AdityaGit8009/TajHotel) | [Merge pull request #1 from AdityaGit8009/codex/focused-maintenance](https://github.com/AdityaGit8009/TajHotel/commit/4b9a882e2376429c7a3883df728019e15c187d8f) |
+| 2026-12-08 | [SecondGitRepo](https://github.com/AdityaGit8009/SecondGitRepo) | [Merge pull request #2 from AdityaGit8009/fix/visible-page-heading](https://github.com/AdityaGit8009/SecondGitRepo/commit/1878340991753cdb11c543ff0c493a5e5b3ba429) |
+| 2026-12-08 | [IIMM-Ayodhya](https://github.com/AdityaGit8009/IIMM-Ayodhya) | [Merge pull request #1 from AdityaGit8009/codex/focused-maintenance](https://github.com/AdityaGit8009/IIMM-Ayodhya/commit/7af418cebbf5e2ac0b92f6c7ae550a7dbdfbe2c3) |
+| 2026-12-08 | [Web-BNMC](https://github.com/AdityaGit8009/Web-BNMC) | [Merge pull request #1 from AdityaGit8009/codex/focused-maintenance](https://github.com/AdityaGit8009/Web-BNMC/commit/2625a6ce8e6395da4b5f415237ed96a8e0ec007a) |
 <!-- RECENT_WORK_END -->
 
 <details>
@@ -57,16 +57,16 @@ The ten most recently pushed repositories I own, excluding forks, archives and t
 <!-- PUBLIC_REPOS_START -->
 | Repository | Primary language | Last push (UTC) |
 | --- | --- | --- |
-| [college-placement-portal](https://github.com/AdityaGit8009/college-placement-portal) | Java | 2026-11-23 |
-| [campus-connect](https://github.com/AdityaGit8009/campus-connect) | JavaScript | 2026-11-23 |
-| [hrms](https://github.com/AdityaGit8009/hrms) | JavaScript | 2026-11-23 |
-| [Spotify-clone](https://github.com/AdityaGit8009/Spotify-clone) | JavaScript | 2026-11-21 |
-| [SecondGitRepo](https://github.com/AdityaGit8009/SecondGitRepo) | HTML | 2026-11-21 |
-| [FTS](https://github.com/AdityaGit8009/FTS) | JavaScript | 2026-11-21 |
-| [IIMM-Ayodhya](https://github.com/AdityaGit8009/IIMM-Ayodhya) | — | 2026-11-21 |
-| [SMS](https://github.com/AdityaGit8009/SMS) | PHP | 2026-11-21 |
-| [lms-laravel](https://github.com/AdityaGit8009/lms-laravel) | Blade | 2026-11-21 |
-| [Web-Robomart-clone](https://github.com/AdityaGit8009/Web-Robomart-clone) | HTML | 2026-11-21 |
+| [Spotify-clone](https://github.com/AdityaGit8009/Spotify-clone) | JavaScript | 2026-12-08 |
+| [TajHotel](https://github.com/AdityaGit8009/TajHotel) | HTML | 2026-12-08 |
+| [GitSecondRepo](https://github.com/AdityaGit8009/GitSecondRepo) | — | 2026-12-08 |
+| [ApnaCollege-Project](https://github.com/AdityaGit8009/ApnaCollege-Project) | Python | 2026-12-08 |
+| [IIMM-Ayodhya](https://github.com/AdityaGit8009/IIMM-Ayodhya) | — | 2026-12-08 |
+| [SecondGitRepo](https://github.com/AdityaGit8009/SecondGitRepo) | HTML | 2026-12-08 |
+| [Web-BNMC](https://github.com/AdityaGit8009/Web-BNMC) | HTML | 2026-12-08 |
+| [Tic-Tac-Toe](https://github.com/AdityaGit8009/Tic-Tac-Toe) | JavaScript | 2026-12-08 |
+| [Keyboard-frontend](https://github.com/AdityaGit8009/Keyboard-frontend) | HTML | 2026-12-08 |
+| [library-admin-panel](https://github.com/AdityaGit8009/library-admin-panel) | TypeScript | 2026-12-08 |
 <!-- PUBLIC_REPOS_END -->
 
 [Browse all public repositories](https://github.com/AdityaGit8009?tab=repositories)
