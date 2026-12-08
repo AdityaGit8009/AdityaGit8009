@@ -34,11 +34,11 @@ The latest change on each of five recently updated public projects. Open a title
 <!-- RECENT_WORK_START -->
 | Date (UTC) | Project | Latest default-branch commit |
 | --- | --- | --- |
-| 2026-12-08 | [hrms](https://github.com/AdityaGit8009/hrms) | [Set the Docker image's default port](https://github.com/AdityaGit8009/hrms/commit/3ea43dfcc687c6c2a81098e897abaa448b6cd0a5) |
-| 2026-12-08 | [OJP](https://github.com/AdityaGit8009/OJP) | [Configure the Django static collection path](https://github.com/AdityaGit8009/OJP/commit/68005ef391db851cf79346f781faa000e984d06e) |
-| 2026-12-08 | [innov-ecom](https://github.com/AdityaGit8009/innov-ecom) | [Correct crawler paths and drop the placeholder sitemap URL](https://github.com/AdityaGit8009/innov-ecom/commit/9aa475ba1c327e270d046a4c3bd8e698e6166d60) |
-| 2026-12-08 | [SIP&#95;innovation](https://github.com/AdityaGit8009/SIP_innovation) | [Document database-free checks for PowerShell](https://github.com/AdityaGit8009/SIP_innovation/commit/b8caa3b98324af5be4448128b74d5b321d61ffa7) |
-| 2026-12-08 | [FTS](https://github.com/AdityaGit8009/FTS) | [Use isolated local data in the development setup](https://github.com/AdityaGit8009/FTS/commit/4b52c3e24cd778febfdfcdc67a1c55a78a23c110) |
+| 2026-12-08 | [Portfolio](https://github.com/AdityaGit8009/Portfolio) | [Redesign Portfolio around a searchable project directory](https://github.com/AdityaGit8009/Portfolio/commit/011dc1b0d25ed183e0e807b7e416e28cc7aacc8f) |
+| 2026-12-08 | [FTS](https://github.com/AdityaGit8009/FTS) | [Publish a read-only preview with synthetic workflow data](https://github.com/AdityaGit8009/FTS/commit/5d24ff46ee3f9495985a70c8f2c6e2f03d34f6e1) |
+| 2026-12-08 | [SMS](https://github.com/AdityaGit8009/SMS) | [Publish a read-only preview with synthetic workflow data](https://github.com/AdityaGit8009/SMS/commit/e5226acc746a3724f28436d62b996bdd87a88a1d) |
+| 2026-12-08 | [lms-laravel](https://github.com/AdityaGit8009/lms-laravel) | [Publish a read-only preview with synthetic workflow data](https://github.com/AdityaGit8009/lms-laravel/commit/8162a527d494a9fc62dd61c0298b06398d7bcd54) |
+| 2026-12-08 | [lms](https://github.com/AdityaGit8009/lms) | [Publish a read-only preview with synthetic workflow data](https://github.com/AdityaGit8009/lms/commit/57dd9cc4cc287acba73752e172513b11cf2a9150) |
 <!-- RECENT_WORK_END -->
 
 <details>
@@ -47,16 +47,16 @@ The latest change on each of five recently updated public projects. Open a title
 <!-- PUBLIC_REPOS_START -->
 | Repository | Primary language | Last push (UTC) |
 | --- | --- | --- |
-| [hrms](https://github.com/AdityaGit8009/hrms) | JavaScript | 2026-12-08 |
-| [OJP](https://github.com/AdityaGit8009/OJP) | Python | 2026-12-08 |
-| [innov-ecom](https://github.com/AdityaGit8009/innov-ecom) | PHP | 2026-12-08 |
-| [SIP&#95;innovation](https://github.com/AdityaGit8009/SIP_innovation) | PHP | 2026-12-08 |
+| [Portfolio](https://github.com/AdityaGit8009/Portfolio) | HTML | 2026-12-08 |
 | [FTS](https://github.com/AdityaGit8009/FTS) | JavaScript | 2026-12-08 |
 | [SMS](https://github.com/AdityaGit8009/SMS) | PHP | 2026-12-08 |
-| [lms](https://github.com/AdityaGit8009/lms) | Blade | 2026-12-08 |
 | [lms-laravel](https://github.com/AdityaGit8009/lms-laravel) | Blade | 2026-12-08 |
-| [library-admin-panel](https://github.com/AdityaGit8009/library-admin-panel) | TypeScript | 2026-12-08 |
-| [TajHotel](https://github.com/AdityaGit8009/TajHotel) | HTML | 2026-12-08 |
+| [lms](https://github.com/AdityaGit8009/lms) | Blade | 2026-12-08 |
+| [hrms](https://github.com/AdityaGit8009/hrms) | JavaScript | 2026-12-08 |
+| [SIP&#95;innovation](https://github.com/AdityaGit8009/SIP_innovation) | PHP | 2026-12-08 |
+| [innov-ecom](https://github.com/AdityaGit8009/innov-ecom) | PHP | 2026-12-08 |
+| [campus-connect](https://github.com/AdityaGit8009/campus-connect) | JavaScript | 2026-12-08 |
+| [JS-Task](https://github.com/AdityaGit8009/JS-Task) | HTML | 2026-12-08 |
 <!-- PUBLIC_REPOS_END -->
 
 [All public repositories](https://github.com/AdityaGit8009?tab=repositories)
