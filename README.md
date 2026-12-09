@@ -34,11 +34,11 @@ The latest change on each of five recently updated public projects. Open a title
 <!-- RECENT_WORK_START -->
 | Date (UTC) | Project | Latest default-branch commit |
 | --- | --- | --- |
-| 2026-12-08 | [Portfolio](https://github.com/AdityaGit8009/Portfolio) | [Redesign Portfolio around a searchable project directory](https://github.com/AdityaGit8009/Portfolio/commit/011dc1b0d25ed183e0e807b7e416e28cc7aacc8f) |
-| 2026-12-08 | [FTS](https://github.com/AdityaGit8009/FTS) | [Publish a read-only preview with synthetic workflow data](https://github.com/AdityaGit8009/FTS/commit/5d24ff46ee3f9495985a70c8f2c6e2f03d34f6e1) |
-| 2026-12-08 | [SMS](https://github.com/AdityaGit8009/SMS) | [Publish a read-only preview with synthetic workflow data](https://github.com/AdityaGit8009/SMS/commit/e5226acc746a3724f28436d62b996bdd87a88a1d) |
-| 2026-12-08 | [lms-laravel](https://github.com/AdityaGit8009/lms-laravel) | [Publish a read-only preview with synthetic workflow data](https://github.com/AdityaGit8009/lms-laravel/commit/8162a527d494a9fc62dd61c0298b06398d7bcd54) |
-| 2026-12-08 | [lms](https://github.com/AdityaGit8009/lms) | [Publish a read-only preview with synthetic workflow data](https://github.com/AdityaGit8009/lms/commit/57dd9cc4cc287acba73752e172513b11cf2a9150) |
+| 2026-12-09 | [php-interview-questions](https://github.com/AdityaGit8009/php-interview-questions) | [Add eight interview follow-ups with answers and sources](https://github.com/AdityaGit8009/php-interview-questions/commit/da13dcd2e6ae8b3983c748677ddf65c250c003b0) |
+| 2026-12-09 | [java-interview-questions](https://github.com/AdityaGit8009/java-interview-questions) | [Add eight interview follow-ups with answers and sources](https://github.com/AdityaGit8009/java-interview-questions/commit/06cec69ee9a4d67bddf7ef46996850da808cc262) |
+| 2026-12-09 | [dbms-interview-questions](https://github.com/AdityaGit8009/dbms-interview-questions) | [Add eight interview follow-ups with answers and sources](https://github.com/AdityaGit8009/dbms-interview-questions/commit/a5f266801c0dfb449751a14c9c32b2a9e8f9a052) |
+| 2026-12-09 | [c-interview-questions](https://github.com/AdityaGit8009/c-interview-questions) | [Add eight interview follow-ups with answers and sources](https://github.com/AdityaGit8009/c-interview-questions/commit/2c9050ebd4fbf5268f057d58196be45cba13472c) |
+| 2026-12-09 | [php-laravel-interview-prep](https://github.com/AdityaGit8009/php-laravel-interview-prep) | [Revise PHP overriding rules and add a practice round](https://github.com/AdityaGit8009/php-laravel-interview-prep/commit/7a83c4d1f3f832b3f0204f603b9bd026b1615b49) |
 <!-- RECENT_WORK_END -->
 
 <details>
@@ -47,16 +47,16 @@ The latest change on each of five recently updated public projects. Open a title
 <!-- PUBLIC_REPOS_START -->
 | Repository | Primary language | Last push (UTC) |
 | --- | --- | --- |
+| [c-interview-questions](https://github.com/AdityaGit8009/c-interview-questions) | — | 2026-12-09 |
+| [dbms-interview-questions](https://github.com/AdityaGit8009/dbms-interview-questions) | — | 2026-12-09 |
+| [java-interview-questions](https://github.com/AdityaGit8009/java-interview-questions) | — | 2026-12-09 |
+| [php-interview-questions](https://github.com/AdityaGit8009/php-interview-questions) | — | 2026-12-09 |
+| [php-laravel-interview-prep](https://github.com/AdityaGit8009/php-laravel-interview-prep) | — | 2026-12-09 |
 | [Portfolio](https://github.com/AdityaGit8009/Portfolio) | HTML | 2026-12-08 |
 | [FTS](https://github.com/AdityaGit8009/FTS) | JavaScript | 2026-12-08 |
 | [SMS](https://github.com/AdityaGit8009/SMS) | PHP | 2026-12-08 |
 | [lms-laravel](https://github.com/AdityaGit8009/lms-laravel) | Blade | 2026-12-08 |
 | [lms](https://github.com/AdityaGit8009/lms) | Blade | 2026-12-08 |
-| [hrms](https://github.com/AdityaGit8009/hrms) | JavaScript | 2026-12-08 |
-| [SIP&#95;innovation](https://github.com/AdityaGit8009/SIP_innovation) | PHP | 2026-12-08 |
-| [innov-ecom](https://github.com/AdityaGit8009/innov-ecom) | PHP | 2026-12-08 |
-| [campus-connect](https://github.com/AdityaGit8009/campus-connect) | JavaScript | 2026-12-08 |
-| [JS-Task](https://github.com/AdityaGit8009/JS-Task) | HTML | 2026-12-08 |
 <!-- PUBLIC_REPOS_END -->
 
 [All public repositories](https://github.com/AdityaGit8009?tab=repositories)
